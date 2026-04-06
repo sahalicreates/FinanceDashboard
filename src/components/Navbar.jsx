@@ -12,7 +12,9 @@ export default function Navbar() {
 
         
 
-        <select
+       <select
+  value={role}
+  onChange={(e)=>setRole(e.target.value)}
   className="bg-slate-800 text-white px-3 py-2 rounded-lg border border-white/20"
 >
   <option value="viewer" className="bg-slate-800 text-white">Viewer</option>
