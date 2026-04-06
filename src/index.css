@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+/* =========================
+   🌈 GLOBAL BACKGROUND
+========================= */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+
+  /* Premium Gradient */
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #4c1d95);
+  color: #e2e8f0;
+}
+
+/* =========================
+   🧊 GLASS CARD
+========================= */
+.card {
+  padding: 20px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================
+   📊 STAT CARDS
+========================= */
+.stat-title {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* =========================
+   🎨 COLORS (REAL HEX)
+========================= */
+.text-income {
+  color: #22c55e; /* green */
+}
+
+.text-expense {
+  color: #ef4444; /* red */
+}
+
+.text-balance {
+  color: #60a5fa; /* blue */
+}
+
+/* =========================
+   🔘 BUTTONS
+========================= */
+.btn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+}
+
+.btn-success {
+  background: #22c55e;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #16a34a;
+}
+
+/* =========================
+   🧾 INPUTS
+========================= */
+.input {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  padding: 8px 12px;
+  border-radius: 10px;
+
+  color: white;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #cbd5f5;
+}
+
+.input:focus {
+  border-color: #3b82f6;
+}
+
+/* =========================
+   📋 TRANSACTION ROW
+========================= */
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  padding: 12px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  transition: 0.3s;
+}
+
+.row:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: scale(1.01);
+}
+
+/* =========================
+   🔥 HEADER BAR
+========================= */
+.navbar {
+  padding: 16px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* =========================
+   ✨ SCROLLBAR (OPTIONAL)
+========================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
